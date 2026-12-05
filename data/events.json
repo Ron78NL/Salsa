@@ -1,14 +1,14 @@
 {
- "bijgewerkt": "2026-12-04T05:59+00:00",
+ "bijgewerkt": "2026-12-05T14:24+00:00",
  "vertrekpunt": "Brugge",
  "opgehaald_per_bron": {
   "Handmatig": 76,
-  "Ticketmaster": 16,
+  "Ticketmaster": 18,
   "Bandsintown": 0,
   "Salsa Vida": 0,
   "Webpagina's": 0
  },
- "aantal": 88,
+ "aantal": 90,
  "events": [
   {
    "titel": "Brussels Salsa Marathon 2026",
@@ -1080,6 +1080,29 @@
    "afstand_km": 163.3
   },
   {
+   "titel": "Zeca Pagodinho",
+   "start": "2027-06-08T20:30",
+   "soort": "concert",
+   "eind": null,
+   "artiesten": [
+    "Zeca Pagodinho"
+   ],
+   "zaal": "TivoliVredenburg",
+   "stad": "Utrecht",
+   "land": "NL",
+   "adres": "Vredenburgkade 11",
+   "lat": 52.09213,
+   "lon": 5.11285,
+   "genres": [
+    "latin"
+   ],
+   "prijs": "",
+   "url": "https://www.ticketmaster.nl/event/zeca-pagodinho-tickets/796521646",
+   "bron": "Ticketmaster",
+   "opmerking": "",
+   "afstand_km": 163.1
+  },
+  {
    "titel": "Salsapulse-social op woensdag",
    "start": "2027-06-09T18:00",
    "soort": "dansavond",
@@ -1122,6 +1145,29 @@
    "bron": "Ticketmaster",
    "opmerking": "",
    "afstand_km": 158.8
+  },
+  {
+   "titel": "Jennifer Lopez - Space Angel - Summer Tour 2027",
+   "start": "2027-06-11T20:00",
+   "soort": "concert",
+   "eind": null,
+   "artiesten": [
+    "Jennifer Lopez"
+   ],
+   "zaal": "AFAS Dome",
+   "stad": "Merksem (Antwerpen)",
+   "land": "BE",
+   "adres": "Schijnpoortweg 119",
+   "lat": 51.23024,
+   "lon": 4.44176,
+   "genres": [
+    "latin"
+   ],
+   "prijs": "",
+   "url": "https://www.ticketmaster.be/event/jennifer-lopez-space-angel-summer-tour-2027-tickets/1256859949",
+   "bron": "Ticketmaster",
+   "opmerking": "",
+   "afstand_km": 84.8
   },
   {
    "titel": "Gipsy Kings featuring Nicolas Reyes",
