@@ -1,14 +1,14 @@
 {
- "bijgewerkt": "2026-12-08T16:46+00:00",
+ "bijgewerkt": "2026-12-09T19:00+00:00",
  "vertrekpunt": "Brugge",
  "opgehaald_per_bron": {
   "Handmatig": 77,
-  "Ticketmaster": 18,
+  "Ticketmaster": 19,
   "Bandsintown": 0,
   "Salsa Vida": 0,
   "Webpagina's": 0
  },
- "aantal": 90,
+ "aantal": 91,
  "events": [
   {
    "titel": "Salsapulse-social op woensdag",
@@ -1344,6 +1344,29 @@
    "bron": "Handmatig + Ticketmaster",
    "opmerking": "",
    "afstand_km": 173.0
+  },
+  {
+   "titel": "Chuwi",
+   "start": "2027-07-10T19:30",
+   "soort": "concert",
+   "eind": null,
+   "artiesten": [
+    "Chuwi"
+   ],
+   "zaal": "Melkweg",
+   "stad": "Amsterdam",
+   "land": "NL",
+   "adres": "Lijnbaansgracht 234 A",
+   "lat": 52.36483,
+   "lon": 4.88127,
+   "genres": [
+    "latin"
+   ],
+   "prijs": "",
+   "url": "https://www.ticketmaster.nl/event/chuwi-tickets/1995319199",
+   "bron": "Ticketmaster",
+   "opmerking": "",
+   "afstand_km": 171.7
   },
   {
    "titel": "B-Salsa maandfeest",
