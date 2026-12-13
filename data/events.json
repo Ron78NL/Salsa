@@ -1,38 +1,15 @@
 {
- "bijgewerkt": "2026-12-12T20:46+00:00",
+ "bijgewerkt": "2026-12-13T19:58+00:00",
  "vertrekpunt": "Brugge",
  "opgehaald_per_bron": {
-  "Handmatig": 77,
+  "Handmatig": 76,
   "Ticketmaster": 20,
   "Bandsintown": 0,
   "Salsa Vida": 0,
   "Webpagina's": 0
  },
- "aantal": 92,
+ "aantal": 91,
  "events": [
-  {
-   "titel": "B-Salsa maandfeest",
-   "start": "2026-12-12T21:00",
-   "soort": "dansavond",
-   "eind": null,
-   "artiesten": [],
-   "zaal": "Azúcar Dansateljée",
-   "stad": "Brugge",
-   "land": "BE",
-   "adres": "Ter Looigemweg 29",
-   "lat": 51.2093,
-   "lon": 3.2247,
-   "genres": [
-    "salsa",
-    "bachata",
-    "kizomba"
-   ],
-   "prijs": "€5",
-   "url": "https://www.salsavida.com/nl/event/belgium/flanders/west-flanders/brugge/b-salsa-monthly-party-at-azucar-dansateljee/",
-   "bron": "Handmatig",
-   "opmerking": "Terugkerend event: check de datum bij de organisator",
-   "afstand_km": 0.0
-  },
   {
    "titel": "Salsapulse-social op woensdag",
    "start": "2026-12-16T18:00",
