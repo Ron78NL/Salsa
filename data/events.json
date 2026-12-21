@@ -1,38 +1,15 @@
 {
- "bijgewerkt": "2026-12-20T10:52+00:00",
+ "bijgewerkt": "2026-12-21T13:02+00:00",
  "vertrekpunt": "Brugge",
  "opgehaald_per_bron": {
   "Handmatig": 76,
-  "Ticketmaster": 19,
+  "Ticketmaster": 20,
   "Bandsintown": 0,
   "Salsa Vida": 0,
   "Webpagina's": 0
  },
  "aantal": 90,
  "events": [
-  {
-   "titel": "Makutano SBK Festival",
-   "start": "2026-12-18",
-   "soort": "festival",
-   "eind": "2026-12-20",
-   "artiesten": [],
-   "zaal": "",
-   "stad": "Brussel",
-   "land": "BE",
-   "adres": "",
-   "lat": 50.8503,
-   "lon": 4.3517,
-   "genres": [
-    "salsa",
-    "bachata",
-    "kizomba"
-   ],
-   "prijs": "",
-   "url": "https://www.salsavida.com/nl/event/belgium/brussels/makutano-sbk-festival/",
-   "bron": "Handmatig",
-   "opmerking": "",
-   "afstand_km": 88.3
-  },
   {
    "titel": "Salsapulse-social op woensdag",
    "start": "2026-12-23T18:00",
@@ -206,6 +183,29 @@
    "bron": "Handmatig",
    "opmerking": "Terugkerend event: check de datum bij de organisator",
    "afstand_km": 38.5
+  },
+  {
+   "titel": "Fiesta Macumba",
+   "start": "2027-01-22T23:30",
+   "soort": "concert",
+   "eind": null,
+   "artiesten": [
+    "Fiesta Macumba"
+   ],
+   "zaal": "Melkweg",
+   "stad": "Amsterdam",
+   "land": "NL",
+   "adres": "Lijnbaansgracht 234 A",
+   "lat": 52.36483,
+   "lon": 4.88127,
+   "genres": [
+    "latin"
+   ],
+   "prijs": "",
+   "url": "https://www.ticketmaster.nl/event/fiesta-macumba-tickets/232931448",
+   "bron": "Ticketmaster",
+   "opmerking": "",
+   "afstand_km": 171.7
   },
   {
    "titel": "Salsapulse-social op woensdag",
