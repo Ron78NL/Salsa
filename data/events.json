@@ -1,14 +1,14 @@
 {
- "bijgewerkt": "2026-12-21T13:02+00:00",
+ "bijgewerkt": "2026-12-22T12:44+00:00",
  "vertrekpunt": "Brugge",
  "opgehaald_per_bron": {
-  "Handmatig": 76,
-  "Ticketmaster": 20,
+  "Handmatig": 77,
+  "Ticketmaster": 21,
   "Bandsintown": 0,
   "Salsa Vida": 0,
   "Webpagina's": 0
  },
- "aantal": 90,
+ "aantal": 92,
  "events": [
   {
    "titel": "Salsapulse-social op woensdag",
@@ -315,6 +315,29 @@
    "bron": "Ticketmaster",
    "opmerking": "",
    "afstand_km": 162.3
+  },
+  {
+   "titel": "SPANISH HEAT",
+   "start": "2027-02-06T23:00",
+   "soort": "concert",
+   "eind": null,
+   "artiesten": [
+    "SPANISH HEAT"
+   ],
+   "zaal": "Metropool Enschede",
+   "stad": "Enschede",
+   "land": "NL",
+   "adres": "Willem Wilminkplein 2",
+   "lat": 52.22255,
+   "lon": 6.89461,
+   "genres": [
+    "latin"
+   ],
+   "prijs": "",
+   "url": "https://www.ticketmaster.nl/event/spanish-heat-tickets/1768854868",
+   "bron": "Ticketmaster",
+   "opmerking": "",
+   "afstand_km": 276.8
   },
   {
    "titel": "Salsapulse-social op woensdag",
@@ -1950,6 +1973,27 @@
   {
    "titel": "Salsapulse-social op woensdag",
    "start": "2027-12-15T18:00",
+   "soort": "dansavond",
+   "eind": null,
+   "artiesten": [],
+   "zaal": "Salsapulse",
+   "stad": "Gent",
+   "land": "BE",
+   "adres": "",
+   "lat": 51.0543,
+   "lon": 3.7174,
+   "genres": [
+    "salsa"
+   ],
+   "prijs": "gratis",
+   "url": "https://www.salsavida.com/nl/event/belgium/flanders/east-flanders/gent/salsapuls-wednesday-socials-in-gent/",
+   "bron": "Handmatig",
+   "opmerking": "Terugkerend event: check de datum bij de organisator",
+   "afstand_km": 38.5
+  },
+  {
+   "titel": "Salsapulse-social op woensdag",
+   "start": "2027-12-22T18:00",
    "soort": "dansavond",
    "eind": null,
    "artiesten": [],
