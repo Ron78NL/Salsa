@@ -1,36 +1,15 @@
 {
- "bijgewerkt": "2026-12-30T12:52+00:00",
+ "bijgewerkt": "2026-12-31T13:10+00:00",
  "vertrekpunt": "Brugge",
  "opgehaald_per_bron": {
-  "Handmatig": 77,
+  "Handmatig": 76,
   "Ticketmaster": 22,
   "Bandsintown": 0,
   "Salsa Vida": 0,
-  "Webpagina's": 0
+  "Webpagina's": 1
  },
  "aantal": 92,
  "events": [
-  {
-   "titel": "Salsapulse-social op woensdag",
-   "start": "2026-12-30T18:00",
-   "soort": "dansavond",
-   "eind": null,
-   "artiesten": [],
-   "zaal": "Salsapulse",
-   "stad": "Gent",
-   "land": "BE",
-   "adres": "",
-   "lat": 51.0543,
-   "lon": 3.7174,
-   "genres": [
-    "salsa"
-   ],
-   "prijs": "gratis",
-   "url": "https://www.salsavida.com/nl/event/belgium/flanders/east-flanders/gent/salsapuls-wednesday-socials-in-gent/",
-   "bron": "Handmatig",
-   "opmerking": "Terugkerend event: check de datum bij de organisator",
-   "afstand_km": 38.5
-  },
   {
    "titel": "Salsapulse-social op woensdag",
    "start": "2027-01-06T18:00",
@@ -1083,6 +1062,29 @@
    "url": "https://www.ticketmaster.be/event/jennifer-lopez-space-angel-summer-tour-2027-tickets/1256859949",
    "bron": "Ticketmaster",
    "opmerking": "",
+   "afstand_km": 84.8
+  },
+  {
+   "titel": "Jennifer Lopez @ AFAS Dome",
+   "start": "2027-06-11T20:00",
+   "soort": "concert",
+   "eind": "2027-06-11",
+   "artiesten": [
+    "Jennifer Lopez"
+   ],
+   "zaal": "AFAS Dome",
+   "stad": "Merksem",
+   "land": "BE",
+   "adres": "Schijnpoortweg 119",
+   "lat": 51.23114,
+   "lon": 4.44135,
+   "genres": [
+    "latin pop"
+   ],
+   "prijs": "",
+   "url": "https://www.songkick.com/concerts/43557223-jennifer-lopez-at-afas-dome?utm_medium=organic&utm_source=microformat",
+   "bron": "songkick.com",
+   "opmerking": "Jennifer Lopez at AFAS Dome at 2027-06-11T20:00:00+0200",
    "afstand_km": 84.8
   },
   {
